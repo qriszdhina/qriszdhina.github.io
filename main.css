@@ -1,0 +1,34 @@
+html, body {
+    max-width: 30cm;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    margin: 1.5em;
+}
+
+body {
+    font-family: 'Delius';
+    text-align: justify;
+    font-size: 1.2em;
+    margin: 0px;
+    padding: 0px;
+}
+
+h1 {
+    font-family: 'Bitcount Ink';
+    font-size: 3em;
+    margin: 0px;
+    padding: 0px;
+}
+
+section {
+    margin: 0.1em;
+    padding: 0.1em;
+}
+
+footer {
+    font-size: 0.8em;
+    padding: 10px;
+    margin: 0;
+}
